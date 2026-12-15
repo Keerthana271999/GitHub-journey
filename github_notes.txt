@@ -1,1 +1,3 @@
 GitHub - central hub
+There are other platforms - Gitlab, Bitbucket
+must have account
